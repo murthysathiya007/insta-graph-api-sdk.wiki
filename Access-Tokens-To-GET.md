@@ -42,7 +42,8 @@ printf '<a href="' . $facebookLogin->getLoginDialogUrl( $redirectUri, $permissio
 
 After the user logs in via Facebook, they are redirected to your specified URI with an appended code. In the given example, Facebook redirects users to "https://path/to/fb/login/redirect.php?code={code}". This code can then be exchanged for an access token in your application.
 
-`use Instagram\AccessToken\AccessToken;
+```
+use Instagram\AccessToken\AccessToken;
 
 $config = array( // instantiation config params
     'app_id' => '<FB_APP_ID>', // facebook app id
@@ -60,5 +61,6 @@ $newToken = $accessToken->getAccessTokenFromCode( $_GET['code'], $redirectUri );
 if ( !$accessToken->isLongLived() ) { // check if our access token is short lived (expires in hours)
     // exchange the short lived token for a long lived token which last about 60 days
     $newToken = $accessToken->getLongLivedAccessToken( $newToken['access_token'] );
-}`
+}
+```
 
