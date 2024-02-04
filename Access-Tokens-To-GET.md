@@ -1,14 +1,16 @@
-1.Login: Users log in via the Facebook login dialog.
-2.Redirect: Facebook sends users back to your redirect URI with a 'code' variable in the URL.
-3.Exchange Code: Use the 'code' to obtain an access token.
-4.Debug Token: Verify permissions and debug access tokens.
-5.Revoke Permissions: If needed, revoke permissions on the access token.
+*Login: Users log in via the Facebook login dialog.**
+*Redirect: Facebook sends users back to your redirect URI with a 'code' variable in the URL.**
+*Exchange Code: Use the 'code' to obtain an access token.**
+*Debug Token: Verify permissions and debug access tokens.**
+*Revoke Permissions: If needed, revoke permissions on the access token.**
 
 ***
 # Facebook Login Dialog
 
 Create a link for users to log in with Facebook by clicking. Upon logging in, Facebook will direct them to a specified redirect URI. Ensure that this redirect URI is added to the "Valid OAuth Redirect URIs" in your app's Facebook Login settings.
-`use Instagram\FacebookLogin\FacebookLogin;
+
+```
+use Instagram\FacebookLogin\FacebookLogin;
 
 $config = array(
     'app_id' => '<FB_APP_ID>', // facebook app id
@@ -33,7 +35,8 @@ $facebookLogin = new FacebookLogin( $config );
 
 printf '<a href="' . $facebookLogin->getLoginDialogUrl( $redirectUri, $permissions ) . '">' .
     'Log in with Facebook' .
-'</a>';`
+'</a>';
+```
 
 # Get Access Token From Code 
 
