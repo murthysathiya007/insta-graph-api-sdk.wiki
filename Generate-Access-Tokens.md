@@ -1,8 +1,6 @@
-*Login: Users log in via the Facebook login dialog.**
-*Redirect: Facebook sends users back to your redirect URI with a 'code' variable in the URL.**
-*Exchange Code: Use the 'code' to obtain an access token.**
-*Debug Token: Verify permissions and debug access tokens.**
-*Revoke Permissions: If needed, revoke permissions on the access token.**
+Login: Users log in via the Facebook login dialog.
+Redirect: Facebook sends users back to your redirect URI with a 'code' variable in the URL.
+Exchange Code: Use the 'code' to obtain an access token.
 
 ***
 # Facebook Login Dialog
